@@ -1,0 +1,2 @@
+# kaankarasah.github.io
+.ıkl
